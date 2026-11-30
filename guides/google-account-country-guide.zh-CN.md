@@ -1,7 +1,5 @@
 # 如何查看和更正 Google 账号关联地区？Google 账号、Google Play 国家及付款资料修改教程
 
-[English Version](./google-account-country-guide.md) | **简体中文**
-
 注册 Google 账号后，有些用户可能会遇到无法正常访问部分 Google 服务的情况。例如，Google Gemini 提示所在地区不受支持、Google Play 无法下载某些应用，或者部分订阅和付款方式不可用。
 
 这些问题有时与 Google 账号关联地区有关。
